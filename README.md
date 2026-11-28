@@ -43,7 +43,7 @@ I'm most interested in the places where layers meet: **hardware ↔ firmware ↔
 var mihajlo = new Engineer
 {
     Studies    = "Electrical Engineering & Computing @ ELFAK, Niš",
-    Focus      = new[] { "Backend (ASP.NET Core)", "Embedded (Arduino)", "Desktop (C++/Qt)" },
+    Focus      = new[] { "Backend (ASP.NET Core)", "Embedded (Arduino,Raspberry Pi, ESP...)", "Desktop (C++/Qt)" },
     Philosophy = "Learn by building: with tests, containers and docs",
     Status     = "Open to internships & junior opportunities"
 };
