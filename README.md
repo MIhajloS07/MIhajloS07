@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:1f3a5f,100:2563eb&height=260&section=header&text=Mihajlo%20Stoiljkovi%C4%87&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=Backend%20%C2%B7%20Embedded%20%C2%B7%20Software%20Engineering&descSize=20&descAlignY=62" width="100%" alt="Header"/>
 
 <a href="https://github.com/MIhajloS07">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=760&height=50&lines=Electrical+Engineering+%26+Computing+%40+ELFAK+Ni%C5%A1;I+build+REST+APIs+with+ASP.NET+Core+%26+Redis;I+build+desktop+apps+with+C%2B%2B+%26+Qt;I+build+IoT+systems+with+Arduino;Open+to+internships+%26+junior+roles+%F0%9F%9A%80" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=760&height=50&lines=Electrical+Engineering+%26+Computing+%40+ELFAK+Ni%C5%A1;I+build+REST+APIs+with+ASP.NET+Core+%26+Redis;I+build+desktop+apps+with+C%2B%2B+%26+Qt;I+build+IoT+systems;Open+to+internships+%26+junior+roles+%F0%9F%9A%80" alt="Typing animation"/>
 </a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mihajlo-stoiljkovic-aa1560355/)
