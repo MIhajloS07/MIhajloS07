@@ -296,7 +296,7 @@ CRUD REST API with unit tests.
 |:--:|:--|:--|
 | 01 | **ZETSS** (national) | C++ programming |
 | 02 | **Global Game Jam** (Metropolitan) | Game development under a deadline |
-| 03 | **Galaksija Cup** | Technical challenges |
+| 03 | **Galaksija Cup / Galaxy Cup** | Technical challenges |
 | 04 | **STEAM Challenge** | Interdisciplinary team project |
 | 05 | **Business Challenge** | Teamwork & idea development |
 
