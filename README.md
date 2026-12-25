@@ -37,7 +37,7 @@
 
 I'm Mihajlo, a **Computer Engineering Technician** (graduate of *Rade Metalac*, Leskovac) and now a first-year student at the **Faculty of Electronic Engineering, University of Niš**.
 
-I'm most interested in the places where layers meet: **hardware ↔ software ↔ backend ↔ UI**. I learn by building complete things, with tests, containers and documentation, not just code snippets.
+I'm most interested in the places where layers meet: **hardware ↔ software ↔ backend ↔ Engineering ↔ UI**. I learn by building complete things, with tests, containers and documentation, not just code snippets.
 
 ```cs
 var mihajlo = new Engineer
