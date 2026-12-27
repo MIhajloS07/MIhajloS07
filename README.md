@@ -12,12 +12,12 @@
 ![Open to work](https://img.shields.io/badge/Open%20to-Internships%20%26%20Junior%20roles-2ea44f?style=for-the-badge)
 
 <sub>
-<a href="#featured-projects">🌟 Projects</a> &nbsp;·&nbsp;
-<a href="#tech-stack">🧰 Tech stack</a> &nbsp;·&nbsp;
-<a href="#courses--certificates">📜 Courses</a> &nbsp;·&nbsp;
-<a href="#competitions">🏆 Competitions</a> &nbsp;·&nbsp;
-<a href="#github-stats">📊 Stats</a> &nbsp;·&nbsp;
-<a href="#lets-connect">🤝 Contact</a>
+<a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+<a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
+<a href="#courses--certificates">Courses</a> &nbsp;·&nbsp;
+<a href="#competitions">Competitions</a> &nbsp;·&nbsp;
+<a href="#github-stats">Stats</a> &nbsp;·&nbsp;
+<a href="#lets-connect">Contact</a>
 </sub>
 
 </div>
