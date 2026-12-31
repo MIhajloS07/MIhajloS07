@@ -84,109 +84,12 @@ Desktop workforce management app with live dashboard and dark/light themes.
 <sub>Arduino · C++ · C# · .NET MAUI · WebSocket</sub><br/>
 IoT street lighting and smart traffic light, built as a team project.
 
+[![Repo](https://img.shields.io/badge/View%20repository-181717?style=flat-square&logo=github)](https://github.com/MIhajloS07/Smart-City-Infrastructure-Smart-Street-Lighting-Smart-Traffic-Light)
+[![Website](https://img.shields.io/badge/Team%20website-Live-2563eb?style=flat-square&logo=netlify&logoColor=white)](https://statuesque-pudding-4a326c.netlify.app/)
+
 </td>
 </tr>
 </table>
-
-### 01 · Personal Finance & Subscription Tracker API
-
-<img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/C%23-12-239120?style=flat-square&logo=csharp&logoColor=white"/> <img src="https://img.shields.io/badge/SQL%20Server-2022-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-7-DC382D?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Tests-54%2F54%20passing-4CAF50?style=flat-square"/>
-
-A production-style **REST API** for tracking users and recurring subscriptions: multi-currency, categories, payment dates and filtering. It uses **cache-aside with Redis**, **EF Core migrations**, DTOs, health checks and Swagger docs. The whole stack starts with **one command** (`docker compose up`).
-
-<details>
-<summary><b>What's inside · animated request flow (click to expand)</b></summary>
-
-<img src="assets/api-flow.svg" width="100%" alt="Cache-aside request lifecycle: cache miss then cache hit"/>
-
-```mermaid
-flowchart LR
-    C([Client / Swagger]) --> CT[Controllers]
-    CT --> S[Services<br/>business logic]
-    S <-->|cache-aside| R[(Redis 7)]
-    S --> EF[EF Core]
-    EF --> DB[(SQL Server 2022)]
-    style C fill:#1f3a5f,color:#fff
-    style R fill:#DC382D,color:#fff
-    style DB fill:#CC2927,color:#fff
-```
-
-- **Architecture:** controllers → services → data layer, dependency injection, DTO pattern, SOLID
-- **Data:** SQL Server 2022 with EF Core migrations, unique-email constraints, foreign keys and cascading deletes
-- **Performance:** async I/O and a Redis caching layer with invalidation on updates
-- **Testing:** **54 tests** (xUnit, Moq, FluentAssertions, EF Core InMemory) across services and controllers
-- **DevOps:** multi-stage Dockerfile, Docker Compose (API + SQL Server + Redis), health checks, `/health` endpoint
-- **API docs:** OpenAPI / Swagger UI
-
-</details>
-
-[![Repo](https://img.shields.io/badge/View%20repository-181717?style=flat-square&logo=github)](https://github.com/MIhajloS07/Personal-Finance-Subscription-Tracker-Web-API)
-
-### 02 · WorkSphere: Desktop workforce management
-
-<img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Qt-Widgets-41CD52?style=flat-square&logo=qt&logoColor=white"/> <img src="https://img.shields.io/badge/SQL%20Server-Express-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/> <img src="https://img.shields.io/badge/CMake-build-064F8C?style=flat-square&logo=cmake&logoColor=white"/>
-
-A modern **C++17 / Qt** desktop app for managing **employees, projects and assignments**, backed by **Microsoft SQL Server**. It has a live dashboard (headcount, active projects, payroll), a polymorphic domain model (`Worker` / `Manager`), validated forms and a **dark/light theme** driven by one QSS template.
-
-<details>
-<summary><b>Highlights · animated request flow (click to expand)</b></summary>
-
-<img src="assets/worksphere-flow.svg" width="100%" alt="WorkSphere request lifecycle"/>
-
-```mermaid
-flowchart LR
-    UI[Qt Widgets UI<br/>dashboard · forms · themes] --> M[Domain model<br/>Employee → Worker / Manager]
-    UI --> Q[Qt SQL · ODBC]
-    Q --> DB[(SQL Server Express)]
-    UI -.-> ST[QSettings<br/>theme · currency · date]
-    style UI fill:#41CD52,color:#000
-    style DB fill:#CC2927,color:#fff
-```
-
-- Animated circular dashboard widgets, live search and a context-aware action bar
-- Two employee types with polymorphic display, edit and payroll logic
-- Projects with **auto Active/Inactive status** derived from the deadline
-- Employee ↔ project assignments with duplicate detection and a live team panel
-- Settings for currency (EUR, USD, RSD, BAM), date format and theme, remembered between sessions
-- Parameterized queries and T-SQL; CMake build
-
-</details>
-
-[![Repo](https://img.shields.io/badge/View%20repository-181717?style=flat-square&logo=github)](https://github.com/MIhajloS07/WorkSphere)
-
-### 03 · Smart City Infrastructure: Street Lighting & Traffic Light
-
-<img src="https://img.shields.io/badge/Arduino-R4%20WiFi%20%2B%20R3-00979D?style=flat-square&logo=arduino&logoColor=white"/> <img src="https://img.shields.io/badge/C%2B%2B-Firmware-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/C%23-Admin%20app-239120?style=flat-square&logo=csharp&logoColor=white"/> <img src="https://img.shields.io/badge/.NET%20MAUI-Mobile-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/WebSocket-Dashboard-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-
-A **team project (Team Smartanci)**: an IoT system where **four HC-SR04 ultrasonic sensors** detect vehicles and an **Arduino Uno R4 WiFi** creates a *moving corridor of light* that follows traffic, saving energy. A second **Arduino Uno R3** runs a smart traffic light over **UART**. It includes a **live web dashboard hosted on the Arduino**, a **C# admin app** and a **.NET MAUI feedback app**. It also has 3D-printed models of the traffic light and street mockup.
-
-<details>
-<summary><b>How it works · animated light logic (click to expand)</b></summary>
-
-<img src="assets/smart-street.svg" width="100%" alt="Cascading street light animation"/>
-
-```mermaid
-flowchart LR
-    S[4 × HC-SR04<br/>sensors] --> SRV[Arduino Uno R4 WiFi<br/>lighting logic + web server]
-    SRV -->|UART| CL[Arduino Uno R3<br/>smart traffic light]
-    SRV -->|HTTP / WebSocket| W[Live web dashboard]
-    SRV -->|WiFi| A[C# admin app]
-    F[.NET MAUI<br/>feedback app] -.-> FS[Formspree]
-    style SRV fill:#00979D,color:#fff
-    style CL fill:#00979D,color:#fff
-```
-
-- **Cascading light logic:** a vehicle at HC1 lights segments S1+S2, HC2 lights S2+S3, and so on, so light follows the car and stays off elsewhere
-- **Protocol:** newline-terminated ASCII messages over UART (`LIGHT,S1,200`, `SENSOR,HC1,120`), with `ACK` / `ERR` handling
-- **Reliability:** if WiFi drops, the traffic light falls back to a safe local timing cycle
-- **Admin app (C#):** live sensor feed, manual segment control, UART monitor, event log
-- **Dashboard:** street visualization, detection history, UART log viewer, AUTO / MANUAL / MAINTENANCE modes
-- **Hardware design:** schematics in KiCad, assembly diagram, 3D-printed housing
-
-</details>
-
-[![Repo](https://img.shields.io/badge/View%20repository-181717?style=flat-square&logo=github)](https://github.com/MIhajloS07/Smart-City-Infrastructure-Smart-Street-Lighting-Smart-Traffic-Light)
-[![Website](https://img.shields.io/badge/Team%20website-Live-2563eb?style=flat-square&logo=netlify&logoColor=white)](https://statuesque-pudding-4a326c.netlify.app/)
 
 ### More from my GitHub
 
